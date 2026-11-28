@@ -350,3 +350,23 @@ The successful gateway, external connectivity, and DNS tests indicate that the M
 ![DNS Resolution Test](../Screenshots/12_wifi_dns_resolution.png)
 
 *macOS Terminal showing a successful DNS lookup for google.com.*
+
+### Network Connectivity Test Results — ServiceNow Documentation
+
+The results of the network connectivity tests were documented in the Work Notes of incident INC0010005.
+
+The technician recorded the following findings:
+
+- Default gateway connectivity: Successful.
+- External internet connectivity: Successful.
+- DNS resolution: Successful.
+
+The tests were performed on the IT technician's MacBook Air and confirmed that the technician's network connection was functioning normally.
+
+The affected user's connectivity issue remains under investigation because the technician's test results do not establish the condition of the user's computer.
+
+**Screenshot:**
+
+![Network Connectivity Test Results](../Screenshots/13_wifi_connectivity_test_results.png)
+
+*ServiceNow Work Notes documenting the network connectivity test results.*
