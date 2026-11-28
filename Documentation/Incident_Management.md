@@ -468,3 +468,13 @@ The next step is to attempt to renew the computer's DHCP lease and verify that i
 ![Wi-Fi IP Configuration Investigation](../Screenshots/17_wifi_ip_configuration_check.png)
 
 *ServiceNow Work Notes documenting the simulated Windows IP configuration investigation.*
+
+### Technician MacBook Air DHCP Configuration Check
+
+The technician performed an actual network configuration check on the MacBook Air using macOS Terminal.
+
+**Commands Used:**
+
+```bash
+ipconfig getifaddr en0
+networksetup -getinfo Wi-Fi
