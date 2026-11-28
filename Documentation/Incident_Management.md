@@ -126,3 +126,16 @@ The incident demonstrates:
 - Customer-reported issue documentation.
 - Urgency and incident state selection.
 - Access to technician Work Notes.
+
+- ### Technician Work Notes
+
+The following screenshot demonstrates how internal troubleshooting notes are documented and saved within an existing ServiceNow incident.
+
+![Incident Work Notes](../Screenshots/02_incident_work_notes.png)
+
+The Work Notes demonstrate:
+
+- Internal technician documentation.
+- Planned troubleshooting steps.
+- Recording investigation progress.
+- Saving updates to an existing incident.
