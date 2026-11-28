@@ -152,3 +152,16 @@ The troubleshooting update demonstrates:
 - Checking the Caps Lock setting.
 - Recording that the login issue continues.
 - Identifying the next troubleshooting action.
+
+### Account Lockout Investigation
+
+The following screenshot demonstrates how a technician documents an account lockout finding during a simulated troubleshooting exercise.
+
+![Account Lockout Investigation](../Screenshots/04_account_lockout_investigation.png)
+
+The investigation demonstrates:
+
+- Documenting an account status check.
+- Recording a simulated account lockout finding.
+- Identifying the appropriate next troubleshooting action.
+- Maintaining an internal record of the investigation.
