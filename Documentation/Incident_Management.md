@@ -542,3 +542,36 @@ This verification was performed on the IT technician's MacBook Air. It does not 
 **Screenshot:**
 
 ![macOS IPv4 Verification](../Screenshots/20_macos_ipv4_verification.png)
+
+### Technician MacBook Air Wi-Fi Interface Verification
+
+The technician inspected the Wi-Fi network interface using macOS Terminal to verify its current operating status and IP configuration.
+
+**Command Used:**
+
+`ifconfig en0`
+
+**Observed Results:**
+
+- Wi-Fi interface: en0.
+- Interface status: Active.
+- IPv4 address: Assigned.
+- Subnet mask: Configured.
+- Broadcast address: Configured.
+- IPv6: Configured.
+
+**Troubleshooting Assessment:**
+
+The technician's MacBook Air has an active Wi-Fi interface and a valid IPv4 configuration.
+
+This supports the earlier connectivity tests showing that the technician's computer has working network connectivity.
+
+The inspection confirms that the technician's Wi-Fi interface is operational. It does not establish whether the simulated Windows user's computer has received a valid DHCP lease.
+
+**Important Note:**
+
+This inspection was performed on the IT technician's MacBook Air. The results are separate from the simulated Windows troubleshooting scenario.
+
+**Screenshot:**
+
+![macOS Wi-Fi Interface Configuration](../Screenshots/21_macos_wifi_interface_configuration.png)
