@@ -370,3 +370,23 @@ The affected user's connectivity issue remains under investigation because the t
 ![Network Connectivity Test Results](../Screenshots/13_wifi_connectivity_test_results.png)
 
 *ServiceNow Work Notes documenting the network connectivity test results.*
+
+### Connectivity Isolation Investigation
+
+The technician began investigating whether the connectivity issue was isolated to the affected computer or involved multiple devices on the same wireless network.
+
+The user was asked to verify whether other devices connected to the same Wi-Fi network could access the internet.
+
+**Investigation Objective:**
+
+- Determine whether the issue affects one device or multiple devices.
+- Identify whether the problem may be related to the computer or wireless network.
+- Narrow down the possible source of the connectivity issue.
+
+**Investigation Status:** Awaiting the simulated user's response.
+
+**Screenshot:**
+
+![Connectivity Isolation Investigation](../Screenshots/14_wifi_connectivity_isolation.png)
+
+*ServiceNow Work Notes documenting the connectivity isolation investigation.*
