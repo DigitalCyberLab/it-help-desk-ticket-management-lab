@@ -192,3 +192,40 @@ The resolution demonstrates:
 - Verifying successful user login.
 - Providing a customer-facing resolution update.
 - Changing the incident state to Resolved.
+
+## 4. Wi-Fi and Internet Connectivity Troubleshooting
+
+### Incident Overview
+
+- **Incident Number:** INC0010005
+- **Caller:** System Administrator
+- **Short Description:** User unable to access the internet over Wi-Fi
+- **Urgency:** 2 - Medium
+- **Initial State:** New
+- **Status:** In Progress
+
+### Initial Investigation
+
+The user reported that their computer was connected to the Wi-Fi network but could not access the internet.
+
+The initial investigation was documented in the ServiceNow Work Notes.
+
+The troubleshooting process will include:
+
+- Verifying the wireless connection.
+- Checking the network configuration.
+- Testing network connectivity.
+- Identifying the possible cause of the issue.
+- Documenting troubleshooting actions and resolution.
+
+### Screenshots
+
+**Initial Wi-Fi Investigation**
+
+![Initial Wi-Fi Investigation](../Screenshots/07_wifi_initial_investigation.png)
+
+*ServiceNow incident showing the initial investigation notes for the Wi-Fi connectivity issue.*
+
+### Completion Status
+
+<escape>In Progress</escape> — Initial incident documentation completed. Wi-Fi troubleshooting and connectivity testing are still pending.
