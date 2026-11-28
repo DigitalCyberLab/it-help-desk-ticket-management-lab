@@ -514,3 +514,31 @@ This test was performed on the IT technician's MacBook Air for DHCP troubleshoot
 **Screenshot:**
 
 ![macOS DHCP Renewal Test](../Screenshots/19_macos_dhcp_renewal_test.png)
+
+### Technician MacBook Air IPv4 Verification
+
+Following the DHCP renewal test, the technician verified the IPv4 address assigned to the MacBook Air.
+
+**Command Used:**
+
+`ipconfig getifaddr en0`
+
+**Observed Result:**
+
+- IPv4 address: Assigned.
+- DHCP configuration: IPv4 address available.
+- Network interface: en0.
+
+**Troubleshooting Assessment:**
+
+The MacBook Air successfully returned an IPv4 address after the DHCP renewal command.
+
+This confirms that the technician's computer has an assigned IPv4 address.
+
+**Important Note:**
+
+This verification was performed on the IT technician's MacBook Air. It does not confirm that the simulated Windows user's computer has received a valid DHCP lease.
+
+**Screenshot:**
+
+![macOS IPv4 Verification](../Screenshots/20_macos_ipv4_verification.png)
