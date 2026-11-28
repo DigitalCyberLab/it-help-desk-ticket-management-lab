@@ -178,3 +178,17 @@ The verification demonstrates:
 - Recording the simulated successful sign-in.
 - Confirming that the reported issue is resolved in the training scenario.
 - Maintaining a record of the troubleshooting outcome.
+
+### Incident Resolution
+
+The following screenshot demonstrates the successful resolution of the simulated Windows login incident in ServiceNow.
+
+![Resolved Incident](../Screenshots/06_incident_resolved.png)
+
+The resolution demonstrates:
+
+- Completing the incident troubleshooting workflow.
+- Documenting the simulated account recovery.
+- Verifying successful user login.
+- Providing a customer-facing resolution update.
+- Changing the incident state to Resolved.
