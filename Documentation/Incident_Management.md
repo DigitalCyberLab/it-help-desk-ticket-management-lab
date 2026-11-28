@@ -226,6 +226,18 @@ The troubleshooting process will include:
 
 *ServiceNow incident showing the initial investigation notes for the Wi-Fi connectivity issue.*
 
-### Completion Status
+### Wi-Fi Connection Verification
 
-<escape>In Progress</escape> — Initial incident documentation completed. Wi-Fi troubleshooting and connectivity testing are still pending.
+The user confirmed that Wi-Fi was enabled and the computer was connected to the expected wireless network.
+
+The wireless signal appeared strong, but internet access remained unavailable.
+
+This indicates that the wireless connection was established, but additional troubleshooting is required to identify why internet connectivity is unavailable.
+
+**Troubleshooting Result:** Wi-Fi connection verified. Internet access still unavailable.
+
+**Screenshot:**
+
+![Wi-Fi Connection Verification](../Screenshots/08_wifi_connection_verification.png)
+
+*ServiceNow Work Notes documenting the Wi-Fi connection verification.*
