@@ -478,3 +478,39 @@ The technician performed an actual network configuration check on the MacBook Ai
 ```bash
 ipconfig getifaddr en0
 networksetup -getinfo Wi-Fi
+
+### Technician MacBook Air DHCP Renewal Test
+
+The technician performed a DHCP renewal test on the MacBook Air using macOS Terminal.
+
+**Command Used:**
+
+`sudo ipconfig set en0 DHCP`
+
+This command requests DHCP network configuration for the technician's Wi-Fi interface (`en0`).
+
+The following command was then used to inspect the Wi-Fi network configuration:
+
+`networksetup -getinfo Wi-Fi`
+
+**Initial Observations:**
+
+- DHCP configuration information was displayed.
+- IPv6 was set to Automatic.
+- The command did not display an IPv4 address, subnet mask, or router address.
+
+**Troubleshooting Assessment:**
+
+The DHCP renewal command was executed successfully without displaying an error. However, the available output does not confirm that the Mac received a valid IPv4 configuration.
+
+Further verification is required using:
+
+`ipconfig getifaddr en0`
+
+**Important Note:**
+
+This test was performed on the IT technician's MacBook Air for DHCP troubleshooting practice. It does not renew or repair the simulated Windows user's DHCP lease.
+
+**Screenshot:**
+
+![macOS DHCP Renewal Test](../Screenshots/19_macos_dhcp_renewal_test.png)
