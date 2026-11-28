@@ -165,3 +165,16 @@ The investigation demonstrates:
 - Recording a simulated account lockout finding.
 - Identifying the appropriate next troubleshooting action.
 - Maintaining an internal record of the investigation.
+
+### Login Verification
+
+The following screenshot demonstrates the final login verification stage of the simulated incident troubleshooting process.
+
+![Login Verification](../Screenshots/05_login_verification.png)
+
+The verification demonstrates:
+
+- Documenting the user's login test.
+- Recording the simulated successful sign-in.
+- Confirming that the reported issue is resolved in the training scenario.
+- Maintaining a record of the troubleshooting outcome.
