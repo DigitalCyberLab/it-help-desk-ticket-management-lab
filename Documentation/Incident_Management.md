@@ -110,3 +110,19 @@ The incident has not yet been resolved.
 **Status:** In Progress
 
 The incident was created and reviewed. Troubleshooting documentation and resolution activities will be recorded as the exercise continues.
+
+## 11. Screenshot Evidence
+
+### ServiceNow Incident Record
+
+The following screenshot demonstrates the creation and review of an incident in ServiceNow.
+
+![ServiceNow Incident Record](../Screenshots/01_servicenow_incident_record.png)
+
+The incident demonstrates:
+
+- Incident ticket creation.
+- Incident number assignment.
+- Customer-reported issue documentation.
+- Urgency and incident state selection.
+- Access to technician Work Notes.
