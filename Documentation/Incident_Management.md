@@ -267,3 +267,26 @@ The Mac successfully displayed its network configuration.
 ![Network Configuration Check](../Screenshots/09_wifi_network_configuration.png)
 
 *macOS Terminal displaying Wi-Fi network configuration information, with identifying network details concealed.*
+
+### Default Gateway Connectivity Test
+
+A connectivity test was performed from the MacBook Air using the macOS Terminal.
+
+The following command was executed:
+
+`ping -c 4 [default-gateway]`
+
+The test returned successful replies from the default gateway.
+
+**Troubleshooting Result:**
+- The Mac successfully communicated with the local router.
+- The local network connection appears functional.
+- Further testing is required to determine whether external internet connectivity and DNS resolution are working correctly.
+
+**Note:** This test was performed on the lab technician's MacBook Air, not the simulated user's computer.
+
+**Screenshot:**
+
+![Default Gateway Connectivity Test](../Screenshots/10_wifi_gateway_connectivity_test.png)
+
+*Successful ping test confirming communication with the local default gateway.*
