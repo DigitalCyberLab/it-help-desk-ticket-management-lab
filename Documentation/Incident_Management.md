@@ -1,1 +1,112 @@
+# Incident Management
 
+## 1. Overview
+
+This document records the incident management activities performed during the ServiceNow IT Help Desk and Ticket Management Lab.
+
+The objective is to understand how Help Desk technicians create, investigate, document, update, and resolve IT support incidents using ServiceNow.
+
+## 2. What Is Incident Management?
+
+Incident Management is the process of identifying, recording, investigating, and resolving interruptions or problems affecting IT services.
+
+Help Desk technicians use incident management systems to track customer-reported issues and document the actions taken to restore normal service.
+
+## 3. Incident Creation
+
+A practice incident was created in ServiceNow to simulate a real Help Desk support request.
+
+### Incident Details
+
+| Field | Recorded Information |
+|---|---|
+| Incident Number | INC0010004 |
+| Short Description | User unable to log in to Windows |
+| Caller | Selected an existing ServiceNow user |
+| Urgency | 2 - Medium |
+| State | New |
+| Issue Category | Windows login problem |
+
+### Customer-Reported Issue
+
+The user reported being unable to log in to their Windows computer because the password was no longer being accepted.
+
+The following customer-visible comment was entered:
+
+"The user reports that they are unable to log in to their Windows computer. The password is no longer being accepted. IT Support will investigate the issue and provide an update."
+
+## 4. Incident Investigation
+
+The incident was opened for investigation.
+
+The following troubleshooting steps were identified:
+
+1. Confirm the user's username.
+2. Check whether Caps Lock is enabled.
+3. Verify whether the account is locked.
+4. Determine whether a password reset is required.
+5. Test the user's login after troubleshooting.
+
+**Note:** These are planned troubleshooting steps for this simulated exercise. They should not be documented as completed actions until actually performed.
+
+## 5. Work Notes vs. Additional Comments
+
+ServiceNow provides separate fields for internal technician documentation and customer communication.
+
+### Work Notes
+
+Work Notes are used by IT support staff to record internal troubleshooting activities.
+
+Examples:
+
+- Checked account lockout status.
+- Verified the username with the user.
+- Investigated Windows login errors.
+- Assisted with an authorized password reset.
+
+### Additional Comments
+
+Additional Comments are used to communicate information directly to the customer.
+
+Examples:
+
+- We are investigating your login issue.
+- Please verify that Caps Lock is disabled.
+- Your password reset has been completed. Please try logging in again.
+
+## 6. Incident Form Views
+
+The Self Service view and Default view were explored.
+
+The Default view provides access to additional incident fields, including Work Notes.
+
+## 7. Incident Status
+
+The incident was successfully created and opened in ServiceNow.
+
+Current incident status: New
+
+The incident has not yet been resolved.
+
+## 8. Key Findings
+
+- ServiceNow assigns a unique number to each incident.
+- The Short Description summarizes the reported issue.
+- Urgency helps indicate how quickly an issue needs attention.
+- Work Notes document internal technician activities.
+- Additional Comments communicate updates to customers.
+- Incident records allow technicians to track support requests through resolution.
+
+## 9. Security and Privacy
+
+- Never record customer passwords in incident records.
+- Do not publish real customer personal information.
+- Sanitize screenshots before uploading them to GitHub.
+- Use fictional scenarios for portfolio documentation.
+- Only perform password resets through authorized account-management systems.
+
+## 10. Completion Status
+
+**Status:** In Progress
+
+The incident was created and reviewed. Troubleshooting documentation and resolution activities will be recorded as the exercise continues.
