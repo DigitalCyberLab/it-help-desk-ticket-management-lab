@@ -290,3 +290,33 @@ The test returned successful replies from the default gateway.
 ![Default Gateway Connectivity Test](../Screenshots/10_wifi_gateway_connectivity_test.png)
 
 *Successful ping test confirming communication with the local default gateway.*
+
+### External Internet Connectivity Test
+
+An external connectivity test was performed from the MacBook Air using macOS Terminal.
+
+The following command was executed:
+
+`ping -c 4 8.8.8.8`
+
+The test completed successfully.
+
+**Test Results:**
+- Packets transmitted: 4
+- Packets received: 4
+- Packet loss: 0%
+- External connectivity: Successful
+
+**Troubleshooting Result:**
+
+The Mac successfully communicated with an external IP address. This confirms that external IP connectivity is working from the lab technician's computer.
+
+Further testing is required to verify DNS resolution.
+
+**Note:** This test was performed on the lab technician's MacBook Air, not the simulated user's computer.
+
+**Screenshot:**
+
+![External Internet Connectivity Test](../Screenshots/11_wifi_external_connectivity_test.png)
+
+*Successful external connectivity test showing zero packet loss.*
