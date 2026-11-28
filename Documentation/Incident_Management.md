@@ -241,3 +241,29 @@ This indicates that the wireless connection was established, but additional trou
 ![Wi-Fi Connection Verification](../Screenshots/08_wifi_connection_verification.png)
 
 *ServiceNow Work Notes documenting the Wi-Fi connection verification.*
+
+### Network Configuration Check
+
+The network configuration was inspected using macOS Terminal with the following command:
+
+`networksetup -getinfo Wi-Fi`
+
+The command displayed the Wi-Fi network configuration, including:
+
+- DHCP configuration.
+- IP address assignment.
+- Subnet mask.
+- Default router.
+- IPv6 configuration.
+
+The Mac successfully displayed its network configuration.
+
+**Troubleshooting Result:** The Mac has an assigned IPv4 address and a configured default router. Further testing is required to determine whether the gateway and internet connection are functioning correctly.
+
+**Note:** This command was executed on the MacBook Air used for the lab. The results represent the lab technician's computer, not the simulated user's computer.
+
+**Screenshot:**
+
+![Network Configuration Check](../Screenshots/09_wifi_network_configuration.png)
+
+*macOS Terminal displaying Wi-Fi network configuration information, with identifying network details concealed.*
