@@ -414,3 +414,28 @@ Further investigation will focus on the affected computer's network adapter, IP 
 ![Simulated User Response](../Screenshots/15_wifi_user_response.png)
 
 *ServiceNow Work Notes documenting the simulated user's response and troubleshooting assessment.*
+
+### Wi-Fi Adapter Investigation
+
+The affected computer's wireless network adapter was checked as part of the simulated troubleshooting exercise.
+
+**Simulated Findings:**
+
+- Wi-Fi adapter: Enabled.
+- Adapter status: Operational.
+- Wireless connection: Connected.
+- Internet access: Still unavailable.
+
+**Troubleshooting Result:**
+
+The wireless adapter appears to be functioning normally, and the computer remains connected to the Wi-Fi network.
+
+The connectivity issue remains unresolved. Further investigation of the affected computer's IP configuration and DNS settings is required.
+
+**Note:** These findings are simulated for training purposes and were not obtained from an actual Windows computer.
+
+**Screenshot:**
+
+![Wi-Fi Adapter Investigation](../Screenshots/16_wifi_adapter_investigation.png)
+
+*ServiceNow Work Notes documenting the simulated Wi-Fi adapter investigation.*
