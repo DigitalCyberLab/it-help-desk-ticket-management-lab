@@ -139,3 +139,16 @@ The Work Notes demonstrate:
 - Planned troubleshooting steps.
 - Recording investigation progress.
 - Saving updates to an existing incident.
+
+### Troubleshooting Progress
+
+The following screenshot demonstrates how a technician documents troubleshooting progress during an ongoing incident.
+
+![Troubleshooting Update](../Screenshots/03_troubleshooting_update.png)
+
+The troubleshooting update demonstrates:
+
+- Verifying the reported username.
+- Checking the Caps Lock setting.
+- Recording that the login issue continues.
+- Identifying the next troubleshooting action.
