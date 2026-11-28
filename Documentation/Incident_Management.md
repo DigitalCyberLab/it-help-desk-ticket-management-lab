@@ -320,3 +320,33 @@ Further testing is required to verify DNS resolution.
 ![External Internet Connectivity Test](../Screenshots/11_wifi_external_connectivity_test.png)
 
 *Successful external connectivity test showing zero packet loss.*
+
+### DNS Resolution Test
+
+A DNS resolution test was performed from the MacBook Air using macOS Terminal.
+
+The following command was executed:
+
+`nslookup google.com`
+
+The test successfully resolved the domain name and returned a public IP address.
+
+**Test Results:**
+- Domain queried: google.com
+- DNS resolution: Successful
+- DNS response: Received
+- IP address returned: Public Google IP address
+
+**Troubleshooting Result:**
+
+DNS resolution is working correctly on the lab technician's MacBook Air.
+
+The successful gateway, external connectivity, and DNS tests indicate that the Mac's internet connection is functioning normally.
+
+**Note:** These tests were performed on the lab technician's MacBook Air, not the simulated user's computer. They demonstrate the troubleshooting commands and methods used during this exercise.
+
+**Screenshot:**
+
+![DNS Resolution Test](../Screenshots/12_wifi_dns_resolution.png)
+
+*macOS Terminal showing a successful DNS lookup for google.com.*
