@@ -390,3 +390,27 @@ The user was asked to verify whether other devices connected to the same Wi-Fi n
 ![Connectivity Isolation Investigation](../Screenshots/14_wifi_connectivity_isolation.png)
 
 *ServiceNow Work Notes documenting the connectivity isolation investigation.*
+
+### Simulated User Response
+
+For this training scenario, the user reported that other devices connected to the same Wi-Fi network could access the internet successfully.
+
+Only the affected computer was experiencing connectivity problems.
+
+**Troubleshooting Findings:**
+
+- Other devices: Internet access working.
+- Affected computer: Internet access unavailable.
+- Possible cause: Issue isolated to the affected computer.
+
+**Next Steps:**
+
+Further investigation will focus on the affected computer's network adapter, IP configuration, and DNS settings.
+
+**Investigation Status:** In Progress.
+
+**Screenshot:**
+
+![Simulated User Response](../Screenshots/15_wifi_user_response.png)
+
+*ServiceNow Work Notes documenting the simulated user's response and troubleshooting assessment.*
