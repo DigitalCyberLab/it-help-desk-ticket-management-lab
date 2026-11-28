@@ -439,3 +439,32 @@ The connectivity issue remains unresolved. Further investigation of the affected
 ![Wi-Fi Adapter Investigation](../Screenshots/16_wifi_adapter_investigation.png)
 
 *ServiceNow Work Notes documenting the simulated Wi-Fi adapter investigation.*
+
+### IP Configuration Investigation
+
+A simulated review of the affected Windows computer's network configuration was performed using the `ipconfig /all` command.
+
+**Simulated Findings:**
+
+- Wi-Fi adapter: Enabled.
+- DHCP: Enabled.
+- IPv4 address: `169.254.18.42`.
+- Subnet mask: `255.255.0.0`.
+- Default gateway: Not configured.
+- DNS servers: Not configured.
+
+**Troubleshooting Assessment:**
+
+The computer received an APIPA address, indicating that it may not have obtained a valid IP address from the DHCP server.
+
+The missing default gateway and DNS configuration explain why the computer cannot access the internet.
+
+The next step is to attempt to renew the computer's DHCP lease and verify that it receives a valid network configuration.
+
+**Note:** These findings are simulated for training purposes and were not obtained from an actual Windows computer.
+
+**Screenshot:**
+
+![Wi-Fi IP Configuration Investigation](../Screenshots/17_wifi_ip_configuration_check.png)
+
+*ServiceNow Work Notes documenting the simulated Windows IP configuration investigation.*
