@@ -23,10 +23,10 @@ Setup activities completed:
 
 The following areas were explored:
 
-- All: Used to locate ServiceNow applications and modules.
-- Incidents: Used to view and manage incident records.
-- Incident Form: Used to create and review support tickets.
-- View Selector: Used to switch between different incident form layouts.
+- **All:** Used to locate ServiceNow applications and modules.
+- **Incidents:** Used to view and manage incident records.
+- **Incident Form:** Used to create and review support tickets.
+- **View Selector:** Used to switch between different incident form layouts.
 
 ## 4. Incident Form Views
 
@@ -53,6 +53,8 @@ The Default View was selected to access the technician documentation fields.
 | State | Current status of the incident |
 | Additional Comments | Customer-visible communication |
 | Work Notes | Internal technician documentation |
+| Resolution Code | Categorizes how the incident was resolved |
+| Resolution Notes | Documents the final resolution |
 
 ## 6. Key Findings
 
@@ -60,13 +62,19 @@ The Default View was selected to access the technician documentation fields.
 - Each incident receives a unique ticket number.
 - Work Notes are used to document internal troubleshooting activities.
 - Additional Comments are used to communicate with the customer.
+- Resolution Codes categorize the outcome of an incident.
+- Resolution Notes document the final troubleshooting outcome.
 - Different form views can display different fields and functionality.
 
 ## 7. Completion Status
 
 **Status:** Completed
 
-The ServiceNow Personal Developer Instance is active and ready for Help Desk incident management exercises.
+The ServiceNow Personal Developer Instance was successfully configured and used to complete two Help Desk practice incidents.
+
+The exercises included incident creation, investigation, troubleshooting documentation, customer communication, and incident resolution.
+
+The environment is ready for future Help Desk training exercises.
 
 ## 8. Security and Privacy
 
@@ -74,3 +82,4 @@ The ServiceNow Personal Developer Instance is active and ready for Help Desk inc
 - Do not publish private instance URLs or account identifiers.
 - Sanitize screenshots before uploading them to GitHub.
 - Never document actual customer passwords or sensitive personal information.
+- Use simulated scenarios when creating public portfolio documentation.
