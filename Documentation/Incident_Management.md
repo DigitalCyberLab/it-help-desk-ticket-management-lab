@@ -575,3 +575,39 @@ This inspection was performed on the IT technician's MacBook Air. The results ar
 **Screenshot:**
 
 ![macOS Wi-Fi Interface Configuration](../Screenshots/21_macos_wifi_interface_configuration.png)
+
+### DHCP Troubleshooting Assessment — Technician MacBook Air
+
+The technician performed a DHCP renewal test on the MacBook Air's Wi-Fi interface (`en0`) using macOS Terminal.
+
+**Command Used:**
+
+`sudo ipconfig set en0 DHCP`
+
+The technician then verified the assigned IPv4 address using:
+
+`ipconfig getifaddr en0`
+
+**Observed Results:**
+
+- IPv4 address: Assigned.
+- Wi-Fi interface: en0.
+- Interface status: Active.
+- Subnet mask: 255.255.255.0.
+- DHCP configuration: Available.
+
+**Troubleshooting Assessment:**
+
+The DHCP renewal command was executed on the technician's MacBook Air. Subsequent verification confirmed that the Mac had an assigned IPv4 address and an active Wi-Fi interface.
+
+These results support the earlier network connectivity tests showing that the technician's MacBook Air has working network connectivity.
+
+No changes were made to the router or other network devices.
+
+**Important Note:**
+
+This troubleshooting activity was performed on the technician's actual MacBook Air. It does not represent a DHCP renewal or repair on another computer.
+
+**Screenshot:**
+
+![DHCP Troubleshooting Assessment](../Screenshots/22_dhcp_troubleshooting_assessment.png)
