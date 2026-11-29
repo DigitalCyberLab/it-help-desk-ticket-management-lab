@@ -6,11 +6,11 @@ This document records practical IT troubleshooting exercises performed during th
 
 The goal is to develop troubleshooting skills commonly required by IT Support Specialists and Help Desk technicians.
 
-Each exercise simulates a customer-reported technical issue and follows the incident management process.
+Each exercise follows the incident management process, including identifying reported problems, investigating possible causes, documenting findings, communicating with users, and recording resolutions.
 
 ## 2. Troubleshooting Methodology
 
-The following process will be used for each support scenario:
+The following process is used for each support scenario:
 
 1. Receive the customer's report.
 2. Identify and understand the problem.
@@ -21,7 +21,7 @@ The following process will be used for each support scenario:
 7. Confirm whether the issue has been resolved.
 8. Record the resolution and update the incident status.
 
-## 3. Exercise 1: Windows Login and Password Issues
+## 3. Exercise 1: Windows Login and Account Lockout
 
 **Scenario:**
 
@@ -32,57 +32,33 @@ A user reports being unable to log in to their Windows computer because their pa
 - Windows rejects the password.
 - User cannot access the desktop.
 - Login attempts are unsuccessful.
+- Account lockout is identified during the simulated investigation.
 
 **Troubleshooting Steps:**
 
 1. Confirm the user's username.
 2. Check whether Caps Lock is enabled.
 3. Verify the keyboard layout.
-4. Determine whether the account is locked.
-5. Check whether the password has expired.
-6. Assist with an authorized password reset if necessary.
-7. Ask the user to test the login again.
+4. Investigate the simulated account lockout.
+5. Determine whether a password reset or account unlock is required.
+6. Document the simulated account recovery procedure.
+7. Verify the simulated successful login.
 
 **ServiceNow Documentation:**
 
 - Record the reported issue in Short Description.
 - Document the customer's explanation in Additional Comments.
 - Record troubleshooting activities in Work Notes.
-- Record the resolution after confirming the issue is fixed.
+- Document the simulated account recovery.
+- Record the resolution after successful login verification.
 
-**Status:** In Progress
+**Incident Number:** INC0010004
 
-## 4. Exercise 2: Account Lockout
+**Status:** Completed
 
-**Scenario:**
+**Training Note:** Account lockout investigation, account recovery, and Windows login verification were simulated. No actual Windows account was modified.
 
-A user reports that their Windows account is locked and they cannot access their computer.
-
-**Symptoms:**
-
-- Account lockout notification.
-- Login attempts are rejected.
-- User cannot access their account.
-
-**Planned Troubleshooting Steps:**
-
-1. Verify the user's identity according to company procedures.
-2. Check the account lockout status.
-3. Determine whether repeated failed login attempts caused the lockout.
-4. Check for saved credentials causing repeated authentication failures.
-5. Unlock the account using an authorized administrative tool.
-6. Ask the user to test access.
-
-**ServiceNow Documentation:**
-
-- Record the account lockout issue.
-- Document investigation findings in Work Notes.
-- Provide customer updates through Additional Comments.
-- Record the resolution after successful access is confirmed.
-
-**Status:** Planned
-
-## 5. Exercise 3: Printer Connectivity Problems
+## 4. Exercise 2: Printer Connectivity Problems
 
 **Scenario:**
 
@@ -112,38 +88,51 @@ A user reports that their computer cannot print documents.
 
 **Status:** Planned
 
-## 6. Exercise 4: Wi-Fi and Internet Connectivity
+## 5. Exercise 3: Wi-Fi and Internet Connectivity
 
 **Scenario:**
 
-A user reports that their computer cannot connect to the internet.
+A user reports that their computer is connected to Wi-Fi but cannot access the internet.
 
 **Symptoms:**
 
-- Wi-Fi connection fails.
+- Wi-Fi connection is established.
 - Internet access is unavailable.
 - Browser pages do not load.
 
-**Planned Troubleshooting Steps:**
+**Troubleshooting Steps Completed:**
 
-1. Confirm Wi-Fi is enabled.
-2. Verify the user is connected to the correct network.
-3. Check the network connection status.
-4. Restart the network adapter if appropriate.
-5. Test connectivity.
-6. Determine whether the issue affects one device or multiple devices.
-7. Escalate if the problem appears to be network-wide.
+1. Verified the simulated Wi-Fi connection.
+2. Checked network configuration.
+3. Tested default gateway connectivity on the technician's MacBook Air.
+4. Tested external IP connectivity.
+5. Verified DNS resolution.
+6. Investigated whether the issue affected one device or multiple devices.
+7. Documented a simulated Wi-Fi adapter investigation.
+8. Identified a simulated APIPA address and missing DHCP configuration.
+9. Performed actual DHCP renewal on the technician's MacBook Air.
+10. Verified IPv4 configuration on the MacBook Air.
+11. Verified the MacBook Air Wi-Fi interface.
+12. Documented the final troubleshooting assessment.
+13. Added a customer-visible resolution update.
+14. Resolved the ServiceNow incident.
 
 **ServiceNow Documentation:**
 
-- Record the connectivity issue.
-- Document diagnostic findings in Work Notes.
-- Provide customer updates through Additional Comments.
-- Record the resolution after connectivity is restored.
+- Documented investigation findings in Work Notes.
+- Recorded customer updates using Additional Comments.
+- Documented the final troubleshooting assessment.
+- Entered resolution notes.
+- Selected the Solution provided resolution code.
+- Changed the incident state to Resolved.
 
-**Status:** Planned
+**Incident Number:** INC0010005
 
-## 7. Exercise 5: Software Installation Problems
+**Status:** Completed
+
+**Training Note:** The affected Windows computer's DHCP problem and correction were simulated. Actual DHCP renewal, IPv4 verification, and Wi-Fi interface checks were performed on the technician's MacBook Air. The MacBook Air results were not presented as actual Windows troubleshooting results.
+
+## 6. Exercise 4: Software Installation Problems
 
 **Scenario:**
 
@@ -174,7 +163,7 @@ A user reports being unable to install required software.
 
 **Status:** Planned
 
-## 8. Exercise 6: Microsoft Outlook Problems
+## 7. Exercise 5: Microsoft Outlook Problems
 
 **Scenario:**
 
@@ -205,7 +194,7 @@ A user reports that Microsoft Outlook is not working correctly.
 
 **Status:** Planned
 
-## 9. Exercise 7: Computer Performance Issues
+## 8. Exercise 6: Computer Performance Issues
 
 **Scenario:**
 
@@ -236,22 +225,23 @@ A user reports that their computer is running slowly.
 
 **Status:** Planned
 
-## 10. Key Skills Developed
+## 9. Key Skills Developed
 
-These exercises are designed to develop the following skills:
+The completed exercises demonstrate the following skills:
 
-- Windows troubleshooting.
-- Account and password support.
-- Printer troubleshooting.
-- Network connectivity troubleshooting.
-- Software installation and support.
-- Microsoft Outlook support.
-- Computer performance analysis.
-- Incident documentation.
+- ServiceNow navigation.
+- Incident creation and management.
+- Windows login and account lockout troubleshooting concepts.
+- Wi-Fi and network connectivity troubleshooting.
+- DHCP and IPv4 configuration concepts.
+- Basic DNS troubleshooting.
+- macOS Terminal commands.
+- Troubleshooting documentation.
 - Customer communication.
+- Work Notes and Additional Comments.
 - Incident resolution and escalation.
 
-## 11. Security and Privacy
+## 10. Security and Privacy
 
 - Never request or record a customer's actual password.
 - Verify user identity before performing account-related actions.
@@ -259,9 +249,19 @@ These exercises are designed to develop the following skills:
 - Follow company procedures when handling customer accounts.
 - Do not expose personal information in screenshots.
 - Sanitize all portfolio documentation before publishing.
+- Clearly identify simulated troubleshooting results.
 
-## 12. Project Status
+## 11. Project Status
 
-**Status:** In Progress
+**Core Project Status:** Completed
 
-The troubleshooting scenarios will be completed through practical exercises using ServiceNow and documented as the lab progresses.
+Two ServiceNow practice incidents were created, investigated, documented, and resolved.
+
+| Incident | Description | Status |
+|---|---|---|
+| INC0010004 | Windows login and account lockout | Resolved |
+| INC0010005 | Wi-Fi and internet connectivity | Resolved |
+
+The remaining printer, software installation, Outlook, and computer performance exercises are planned for future practice.
+
+The completed exercises demonstrate familiarity with the incident management workflow used by IT Support Specialists.
