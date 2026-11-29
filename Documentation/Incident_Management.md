@@ -675,3 +675,14 @@ The simulated issue was documented as corrected, with the computer receiving a v
 **Screenshot:**
 
 ![Wi-Fi Incident Resolved](../Screenshots/24_wifi_incident_resolved.png)
+
+## Overall Incident Management Status
+
+| Incident | Description | Status |
+|---|---|---|
+| INC0010004 | Windows login problem | Resolved |
+| INC0010005 | Wi-Fi and internet connectivity problem | Resolved |
+
+Both practice incidents have been documented and moved to the Resolved state in ServiceNow.
+
+The exercises demonstrate incident creation, investigation, technician Work Notes, customer-facing comments, troubleshooting documentation, and incident resolution.
