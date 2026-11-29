@@ -24,7 +24,7 @@ A practice incident was created in ServiceNow to simulate a real Help Desk suppo
 | Short Description | User unable to log in to Windows |
 | Caller | Selected an existing ServiceNow user |
 | Urgency | 2 - Medium |
-| State | New |
+| State | Resolved |
 | Issue Category | Windows login problem |
 
 ### Customer-Reported Issue
@@ -37,17 +37,17 @@ The following customer-visible comment was entered:
 
 ## 4. Incident Investigation
 
-The incident was opened for investigation.
+The incident was opened and investigated as part of a simulated Windows login troubleshooting exercise.
 
-The following troubleshooting steps were identified:
+The following troubleshooting activities were simulated:
 
-1. Confirm the user's username.
-2. Check whether Caps Lock is enabled.
-3. Verify whether the account is locked.
-4. Determine whether a password reset is required.
-5. Test the user's login after troubleshooting.
+1. Confirmed the user's username.
+2. Checked whether Caps Lock was enabled.
+3. Investigated the possibility of an account lockout.
+4. Simulated the account recovery process.
+5. Simulated successful login verification.
 
-**Note:** These are planned troubleshooting steps for this simulated exercise. They should not be documented as completed actions until actually performed.
+**Note:** The Windows login and account recovery activities were simulated for this training exercise. No actual Windows account was modified. The simulated troubleshooting and login verification were documented in ServiceNow.
 
 ## 5. Work Notes vs. Additional Comments
 
@@ -62,7 +62,7 @@ Examples:
 - Checked account lockout status.
 - Verified the username with the user.
 - Investigated Windows login errors.
-- Assisted with an authorized password reset.
+- Documented the simulated account recovery process.
 
 ### Additional Comments
 
@@ -72,7 +72,7 @@ Examples:
 
 - We are investigating your login issue.
 - Please verify that Caps Lock is disabled.
-- Your password reset has been completed. Please try logging in again.
+- The simulated password recovery process has been completed. Please try logging in again.
 
 ## 6. Incident Form Views
 
@@ -82,11 +82,13 @@ The Default view provides access to additional incident fields, including Work N
 
 ## 7. Incident Status
 
-The incident was successfully created and opened in ServiceNow.
+The incident was successfully created, investigated, documented, and resolved in ServiceNow.
 
-Current incident status: New
+**Incident Number:** INC0010004
 
-The incident has not yet been resolved.
+**Current Status:** Resolved
+
+The simulated account recovery and successful login verification were documented as part of the training exercise.
 
 ## 8. Key Findings
 
@@ -107,9 +109,13 @@ The incident has not yet been resolved.
 
 ## 10. Completion Status
 
-**Status:** In Progress
+**Status:** Completed
 
-The incident was created and reviewed. Troubleshooting documentation and resolution activities will be recorded as the exercise continues.
+The incident was successfully created, investigated, documented, and resolved in ServiceNow.
+
+The simulated Windows login and account recovery activities were completed and documented. The second incident involved Wi-Fi and internet connectivity troubleshooting and was also resolved.
+
+Both practice incidents have been documented in ServiceNow.
 
 ## 11. Screenshot Evidence
 
@@ -127,7 +133,7 @@ The incident demonstrates:
 - Urgency and incident state selection.
 - Access to technician Work Notes.
 
-- ### Technician Work Notes
+### Technician Work Notes
 
 The following screenshot demonstrates how internal troubleshooting notes are documented and saved within an existing ServiceNow incident.
 
@@ -136,13 +142,13 @@ The following screenshot demonstrates how internal troubleshooting notes are doc
 The Work Notes demonstrate:
 
 - Internal technician documentation.
-- Planned troubleshooting steps.
+- Recording troubleshooting activities.
 - Recording investigation progress.
 - Saving updates to an existing incident.
 
 ### Troubleshooting Progress
 
-The following screenshot demonstrates how a technician documents troubleshooting progress during an ongoing incident.
+The following screenshot demonstrates how a technician documents troubleshooting progress during an incident.
 
 ![Troubleshooting Update](../Screenshots/03_troubleshooting_update.png)
 
@@ -150,7 +156,7 @@ The troubleshooting update demonstrates:
 
 - Verifying the reported username.
 - Checking the Caps Lock setting.
-- Recording that the login issue continues.
+- Recording that the login issue continued.
 - Identifying the next troubleshooting action.
 
 ### Account Lockout Investigation
@@ -176,7 +182,7 @@ The verification demonstrates:
 
 - Documenting the user's login test.
 - Recording the simulated successful sign-in.
-- Confirming that the reported issue is resolved in the training scenario.
+- Confirming that the reported issue was resolved in the training scenario.
 - Maintaining a record of the troubleshooting outcome.
 
 ### Incident Resolution
@@ -189,11 +195,11 @@ The resolution demonstrates:
 
 - Completing the incident troubleshooting workflow.
 - Documenting the simulated account recovery.
-- Verifying successful user login.
+- Verifying successful user login in the training scenario.
 - Providing a customer-facing resolution update.
 - Changing the incident state to Resolved.
 
-## 4. Wi-Fi and Internet Connectivity Troubleshooting
+## 12. Wi-Fi and Internet Connectivity Troubleshooting
 
 ### Incident Overview
 
@@ -202,7 +208,7 @@ The resolution demonstrates:
 - **Short Description:** User unable to access the internet over Wi-Fi
 - **Urgency:** 2 - Medium
 - **Initial State:** New
-- **Status:** In Progress
+- **Final Status:** Resolved
 
 ### Initial Investigation
 
@@ -210,7 +216,7 @@ The user reported that their computer was connected to the Wi-Fi network but cou
 
 The initial investigation was documented in the ServiceNow Work Notes.
 
-The troubleshooting process will include:
+The investigation included:
 
 - Verifying the wireless connection.
 - Checking the network configuration.
@@ -232,9 +238,9 @@ The user confirmed that Wi-Fi was enabled and the computer was connected to the 
 
 The wireless signal appeared strong, but internet access remained unavailable.
 
-This indicates that the wireless connection was established, but additional troubleshooting is required to identify why internet connectivity is unavailable.
+This indicated that the wireless connection was established, but additional troubleshooting was necessary to identify why internet connectivity was unavailable.
 
-**Troubleshooting Result:** Wi-Fi connection verified. Internet access still unavailable.
+**Troubleshooting Result:** Wi-Fi connection verified. Internet access remained unavailable.
 
 **Screenshot:**
 
@@ -258,7 +264,7 @@ The command displayed the Wi-Fi network configuration, including:
 
 The Mac successfully displayed its network configuration.
 
-**Troubleshooting Result:** The Mac has an assigned IPv4 address and a configured default router. Further testing is required to determine whether the gateway and internet connection are functioning correctly.
+**Troubleshooting Result:** The Mac had an assigned IPv4 address and a configured default router.
 
 **Note:** This command was executed on the MacBook Air used for the lab. The results represent the lab technician's computer, not the simulated user's computer.
 
@@ -270,7 +276,7 @@ The Mac successfully displayed its network configuration.
 
 ### Default Gateway Connectivity Test
 
-A connectivity test was performed from the MacBook Air using the macOS Terminal.
+A connectivity test was performed from the MacBook Air using macOS Terminal.
 
 The following command was executed:
 
@@ -279,9 +285,10 @@ The following command was executed:
 The test returned successful replies from the default gateway.
 
 **Troubleshooting Result:**
+
 - The Mac successfully communicated with the local router.
-- The local network connection appears functional.
-- Further testing is required to determine whether external internet connectivity and DNS resolution are working correctly.
+- The local network connection was functional.
+- The gateway connectivity test completed successfully.
 
 **Note:** This test was performed on the lab technician's MacBook Air, not the simulated user's computer.
 
@@ -309,9 +316,7 @@ The test completed successfully.
 
 **Troubleshooting Result:**
 
-The Mac successfully communicated with an external IP address. This confirms that external IP connectivity is working from the lab technician's computer.
-
-Further testing is required to verify DNS resolution.
+The Mac successfully communicated with an external IP address. This confirmed that external IP connectivity was working from the lab technician's computer.
 
 **Note:** This test was performed on the lab technician's MacBook Air, not the simulated user's computer.
 
@@ -339,9 +344,9 @@ The test successfully resolved the domain name and returned a public IP address.
 
 **Troubleshooting Result:**
 
-DNS resolution is working correctly on the lab technician's MacBook Air.
+DNS resolution was working correctly on the lab technician's MacBook Air.
 
-The successful gateway, external connectivity, and DNS tests indicate that the Mac's internet connection is functioning normally.
+The successful gateway, external connectivity, and DNS tests confirmed that the Mac's internet connection was functioning normally.
 
 **Note:** These tests were performed on the lab technician's MacBook Air, not the simulated user's computer. They demonstrate the troubleshooting commands and methods used during this exercise.
 
@@ -363,7 +368,7 @@ The technician recorded the following findings:
 
 The tests were performed on the IT technician's MacBook Air and confirmed that the technician's network connection was functioning normally.
 
-The affected user's connectivity issue remains under investigation because the technician's test results do not establish the condition of the user's computer.
+The affected user's connectivity issue required separate investigation because the technician's test results did not establish the condition of the user's computer.
 
 **Screenshot:**
 
@@ -373,17 +378,17 @@ The affected user's connectivity issue remains under investigation because the t
 
 ### Connectivity Isolation Investigation
 
-The technician began investigating whether the connectivity issue was isolated to the affected computer or involved multiple devices on the same wireless network.
+The technician investigated whether the connectivity issue was isolated to the affected computer or involved multiple devices on the same wireless network.
 
 The user was asked to verify whether other devices connected to the same Wi-Fi network could access the internet.
 
 **Investigation Objective:**
 
-- Determine whether the issue affects one device or multiple devices.
-- Identify whether the problem may be related to the computer or wireless network.
+- Determine whether the issue affected one device or multiple devices.
+- Identify whether the problem was related to the computer or wireless network.
 - Narrow down the possible source of the connectivity issue.
 
-**Investigation Status:** Awaiting the simulated user's response.
+**Investigation Status:** Completed.
 
 **Screenshot:**
 
@@ -405,9 +410,9 @@ Only the affected computer was experiencing connectivity problems.
 
 **Next Steps:**
 
-Further investigation will focus on the affected computer's network adapter, IP configuration, and DNS settings.
+The investigation focused on the affected computer's network adapter, IP configuration, and DNS settings.
 
-**Investigation Status:** In Progress.
+**Investigation Status:** Completed.
 
 **Screenshot:**
 
@@ -419,6 +424,7 @@ Further investigation will focus on the affected computer's network adapter, IP 
 
 The affected computer's wireless network adapter was checked as part of the simulated troubleshooting exercise.
 
+
 **Simulated Findings:**
 
 - Wi-Fi adapter: Enabled.
@@ -428,9 +434,9 @@ The affected computer's wireless network adapter was checked as part of the simu
 
 **Troubleshooting Result:**
 
-The wireless adapter appears to be functioning normally, and the computer remains connected to the Wi-Fi network.
+The wireless adapter appeared to be functioning normally, and the computer remained connected to the Wi-Fi network.
 
-The connectivity issue remains unresolved. Further investigation of the affected computer's IP configuration and DNS settings is required.
+The connectivity issue was isolated to the affected computer. Further investigation of the simulated computer's IP configuration identified a possible DHCP assignment problem.
 
 **Note:** These findings are simulated for training purposes and were not obtained from an actual Windows computer.
 
@@ -459,7 +465,7 @@ The computer received an APIPA address, indicating that it may not have obtained
 
 The missing default gateway and DNS configuration explain why the computer cannot access the internet.
 
-The next step is to attempt to renew the computer's DHCP lease and verify that it receives a valid network configuration.
+The simulated investigation identified a DHCP address assignment problem. The simulated resolution and final troubleshooting assessment are documented later in this section.
 
 **Note:** These findings are simulated for training purposes and were not obtained from an actual Windows computer.
 
@@ -473,83 +479,11 @@ The next step is to attempt to renew the computer's DHCP lease and verify that i
 
 The technician performed an actual network configuration check on the MacBook Air using macOS Terminal.
 
-**Commands Used:**
-
-
-### Technician MacBook Air DHCP Renewal Test
-
-The technician performed a DHCP renewal test on the MacBook Air using macOS Terminal.
-
-**Commands Used:**
-
-```bash
-sudo ipconfig set en0 DHCP
-networksetup -getinfo Wi-Fi
-```
-
-These commands request DHCP network configuration for the technician's Wi-Fi interface (`en0`) and display the current Wi-Fi network configuration.
-
-**Initial Observations:**
-
-- DHCP configuration information was displayed.
-- IPv6 was set to Automatic.
-- The command did not display an IPv4 address, subnet mask, or router address.
-
-**Troubleshooting Assessment:**
-
-The DHCP renewal command was executed successfully without displaying an error. However, the available output does not confirm that the Mac received a valid IPv4 configuration.
-
-Further verification was performed using:
-
-```bash
-ipconfig getifaddr en0
-```
-
-**Important Note:**
-
-This test was performed on the IT technician's MacBook Air for DHCP troubleshooting practice. It does not renew or repair the simulated Windows user's DHCP lease.
-
-**Screenshot:**
-
-![macOS DHCP Renewal Test](../Screenshots/19_macos_dhcp_renewal_test.png)
-
----
-
-### Technician MacBook Air IPv4 Verification
-
-Following the DHCP renewal test, the technician verified the IPv4 address assigned to the MacBook Air.
-
 **Command Used:**
 
 ```bash
-ipconfig getifaddr en0
-```
+networksetup -getinfo Wi-Fi
 
-**Observed Result:**
-
-- IPv4 address: Assigned.
-- DHCP configuration: IPv4 address available.
-- Network interface: en0.
-
-**Troubleshooting Assessment:**
-
-The MacBook Air successfully returned an IPv4 address after the DHCP renewal command.
-
-This confirms that the technician's computer has an assigned IPv4 address.
-
-**Important Note:**
-
-This verification was performed on the IT technician's MacBook Air. It does not confirm that the simulated Windows user's computer has received a valid DHCP lease.
-
-**Screenshot:**
-
-![macOS IPv4 Verification](../Screenshots/20_macos_ipv4_verification.png)
-
----
-
-### Technician MacBook Air Wi-Fi Interface Verification
-
-The technician inspected the Wi-Fi network interface using macOS Terminal to verify its current operating status and IP configuration.
 
 **Command Used:**
 
@@ -572,7 +506,7 @@ The technician's MacBook Air has an active Wi-Fi interface and a valid IPv4 conf
 
 This supports the earlier connectivity tests showing that the technician's computer has working network connectivity.
 
-The inspection confirms that the technician's Wi-Fi interface is operational. It does not establish whether the simulated Windows user's computer has received a valid DHCP lease.
+The inspection confirms that the technician's Wi-Fi interface is operational. However, it does not establish whether the simulated Windows user's computer has received a valid DHCP lease.
 
 **Important Note:**
 
@@ -633,6 +567,7 @@ The technician verified the DHCP configuration, IPv4 address, and Wi-Fi interfac
 The simulated investigation identified a DHCP address assignment issue on the affected Windows computer. The simulated troubleshooting outcome was that DHCP address assignment was restored and the computer received a valid network configuration.
 
 **Final Assessment:**
+
 - Technician MacBook Air DHCP configuration: Verified.
 - Technician MacBook Air IPv4 configuration: Verified.
 - Technician MacBook Air Wi-Fi interface: Verified.
@@ -685,4 +620,4 @@ The simulated issue was documented as corrected, with the computer receiving a v
 
 Both practice incidents have been documented and moved to the Resolved state in ServiceNow.
 
-The exercises demonstrate incident creation, investigation, technician Work Notes, customer-facing comments, troubleshooting documentation, and incident resolution.
+These exercises demonstrate incident creation, investigation, technician Work Notes, customer-facing comments, troubleshooting documentation, and incident resolution.
