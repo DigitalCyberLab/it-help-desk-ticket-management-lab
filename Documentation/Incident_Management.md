@@ -475,23 +475,19 @@ The technician performed an actual network configuration check on the MacBook Ai
 
 **Commands Used:**
 
-```bash
-ipconfig getifaddr en0
-networksetup -getinfo Wi-Fi
 
 ### Technician MacBook Air DHCP Renewal Test
 
 The technician performed a DHCP renewal test on the MacBook Air using macOS Terminal.
 
-**Command Used:**
+**Commands Used:**
 
-`sudo ipconfig set en0 DHCP`
+```bash
+sudo ipconfig set en0 DHCP
+networksetup -getinfo Wi-Fi
+```
 
-This command requests DHCP network configuration for the technician's Wi-Fi interface (`en0`).
-
-The following command was then used to inspect the Wi-Fi network configuration:
-
-`networksetup -getinfo Wi-Fi`
+These commands request DHCP network configuration for the technician's Wi-Fi interface (`en0`) and display the current Wi-Fi network configuration.
 
 **Initial Observations:**
 
@@ -503,9 +499,11 @@ The following command was then used to inspect the Wi-Fi network configuration:
 
 The DHCP renewal command was executed successfully without displaying an error. However, the available output does not confirm that the Mac received a valid IPv4 configuration.
 
-Further verification is required using:
+Further verification was performed using:
 
-`ipconfig getifaddr en0`
+```bash
+ipconfig getifaddr en0
+```
 
 **Important Note:**
 
@@ -515,13 +513,17 @@ This test was performed on the IT technician's MacBook Air for DHCP troubleshoot
 
 ![macOS DHCP Renewal Test](../Screenshots/19_macos_dhcp_renewal_test.png)
 
+---
+
 ### Technician MacBook Air IPv4 Verification
 
 Following the DHCP renewal test, the technician verified the IPv4 address assigned to the MacBook Air.
 
 **Command Used:**
 
-`ipconfig getifaddr en0`
+```bash
+ipconfig getifaddr en0
+```
 
 **Observed Result:**
 
@@ -543,13 +545,17 @@ This verification was performed on the IT technician's MacBook Air. It does not 
 
 ![macOS IPv4 Verification](../Screenshots/20_macos_ipv4_verification.png)
 
+---
+
 ### Technician MacBook Air Wi-Fi Interface Verification
 
 The technician inspected the Wi-Fi network interface using macOS Terminal to verify its current operating status and IP configuration.
 
 **Command Used:**
 
-`ifconfig en0`
+```bash
+ifconfig en0
+```
 
 **Observed Results:**
 
@@ -576,17 +582,23 @@ This inspection was performed on the IT technician's MacBook Air. The results ar
 
 ![macOS Wi-Fi Interface Configuration](../Screenshots/21_macos_wifi_interface_configuration.png)
 
+---
+
 ### DHCP Troubleshooting Assessment — Technician MacBook Air
 
 The technician performed a DHCP renewal test on the MacBook Air's Wi-Fi interface (`en0`) using macOS Terminal.
 
 **Command Used:**
 
-`sudo ipconfig set en0 DHCP`
+```bash
+sudo ipconfig set en0 DHCP
+```
 
 The technician then verified the assigned IPv4 address using:
 
-`ipconfig getifaddr en0`
+```bash
+ipconfig getifaddr en0
+```
 
 **Observed Results:**
 
