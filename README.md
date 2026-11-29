@@ -17,6 +17,7 @@ The project focuses on understanding how IT Support Specialists use ticketing sy
 - Document troubleshooting activities using Work Notes.
 - Communicate with users using customer-visible comments.
 - Understand incident urgency and status.
+- Practice troubleshooting common IT support issues.
 - Practice resolving incidents.
 - Develop professional IT support documentation skills.
 
@@ -24,17 +25,26 @@ The project focuses on understanding how IT Support Specialists use ticketing sy
 
 - ServiceNow IT Service Management (ITSM)
 - ServiceNow Personal Developer Instance (PDI)
-- Web Browser
+- macOS Terminal
 - Windows troubleshooting concepts
+- Network troubleshooting commands
+- Web Browser
 - GitHub
 
 ## 4. Lab Environment
 
-The exercises are performed using a ServiceNow Personal Developer Instance.
+The exercises were performed using a ServiceNow Personal Developer Instance.
 
-The environment is used to simulate Help Desk activities without affecting real business systems or customer accounts.
+The environment was used to simulate Help Desk activities without affecting real business systems or customer accounts.
 
-All troubleshooting results involving account recovery are simulated for training purposes.
+The lab included:
+
+- ServiceNow incident management.
+- Simulated Windows login and account lockout troubleshooting.
+- Simulated Windows Wi-Fi and DHCP troubleshooting.
+- Actual network connectivity and DHCP configuration tests performed on the technician's MacBook Air.
+
+**Training Note:** Windows troubleshooting findings and account recovery activities were simulated. Actual network commands and configuration checks were performed on the technician's MacBook Air. These actual Mac results were kept separate from the simulated Windows findings.
 
 ## 5. Practical Exercises
 
@@ -48,35 +58,58 @@ All troubleshooting results involving account recovery are simulated for trainin
 
 ### Exercise 2: Incident Creation
 
-- Created a new incident ticket.
-- Entered a short description of the reported issue.
-- Selected an existing caller.
+- Created new incident tickets.
+- Entered short descriptions of reported issues.
+- Selected existing callers.
 - Added customer-visible comments.
 - Selected incident urgency and state.
-- Saved and accessed the incident record.
+- Saved and accessed incident records.
 
 ### Exercise 3: Incident Investigation and Documentation
 
-- Reviewed the incident record.
+- Reviewed incident records.
 - Identified the difference between Work Notes and customer-visible comments.
 - Documented troubleshooting activities.
 - Recorded investigation progress.
 - Added internal technician notes.
+- Updated incident records.
 
 ### Exercise 4: Troubleshooting and Account Recovery Simulation
 
-- Simulated verification of the Windows username.
+- Simulated verification of a Windows username.
 - Simulated checking the Caps Lock setting.
 - Documented a simulated account lockout finding.
-- Documented the simulated account unlock procedure.
+- Documented the simulated account recovery procedure.
 - Simulated successful Windows login verification.
+- Completed and resolved the login incident.
 
-### Exercise 5: Customer Communication and Incident Resolution
+### Exercise 5: Wi-Fi and Internet Connectivity Troubleshooting
 
+- Created an incident for a Wi-Fi connectivity problem.
+- Documented the initial investigation.
+- Verified the simulated wireless connection.
+- Performed network connectivity tests on the technician's MacBook Air.
+- Tested default gateway connectivity.
+- Tested external IP connectivity.
+- Verified DNS resolution.
+- Investigated a simulated Wi-Fi adapter issue.
+- Documented a simulated APIPA address and DHCP configuration problem.
+- Performed actual DHCP renewal and IPv4 verification on the MacBook Air.
+- Verified the MacBook Air Wi-Fi interface.
+- Documented the final troubleshooting assessment.
 - Added a customer-visible resolution update.
-- Documented the troubleshooting outcome.
-- Changed the incident state to Resolved.
-- Verified the resolved incident record.
+- Completed and resolved the Wi-Fi incident.
+
+**Note:** The affected Windows computer's DHCP issue and correction were simulated. The MacBook Air tests were actual technician-side tests and did not represent a repair of a Windows computer.
+
+### Exercise 6: Customer Communication and Incident Resolution
+
+- Added customer-visible updates.
+- Documented troubleshooting outcomes.
+- Entered resolution notes.
+- Selected appropriate resolution codes.
+- Changed incident states to Resolved.
+- Verified resolved incident records.
 
 ## 6. Key Skills Developed
 
@@ -87,6 +120,10 @@ All troubleshooting results involving account recovery are simulated for trainin
 - Troubleshooting documentation
 - Work Notes and customer-visible comments
 - Incident urgency and status management
+- Windows troubleshooting concepts
+- macOS Terminal
+- Basic network troubleshooting
+- DHCP and IPv4 configuration concepts
 - Incident resolution
 - IT Service Management fundamentals
 
@@ -100,7 +137,7 @@ Supporting documentation is available in the Documentation folder:
 
 ## 8. Screenshots
 
-Screenshots documenting the completed ServiceNow exercises are available in the Screenshots folder.
+Screenshots documenting the ServiceNow exercises are available in the Screenshots folder.
 
 The screenshots demonstrate:
 
@@ -109,18 +146,29 @@ The screenshots demonstrate:
 - Troubleshooting progress.
 - Account lockout investigation.
 - Login verification.
+- Wi-Fi connectivity investigation.
+- Network connectivity testing.
+- DNS resolution.
+- DHCP configuration checks.
+- IPv4 verification.
+- Final troubleshooting assessment.
 - Incident resolution.
 
-All screenshots are reviewed and sanitized to avoid exposing personal information or sensitive environment details.
+All published screenshots are reviewed and sanitized to avoid exposing personal information or sensitive environment details.
 
 ## 9. Project Status
 
-**Status:** In Progress
+**Status:** Completed
 
-The initial ServiceNow incident management exercise has been completed.
+The ServiceNow IT Help Desk and Ticket Management Lab was completed with two documented practice incidents.
 
-Additional Help Desk troubleshooting scenarios will be developed and documented as part of this project.
+| Incident | Description | Status |
+|---|---|---|
+| INC0010004 | Windows login problem | Resolved |
+| INC0010005 | Wi-Fi and internet connectivity problem | Resolved |
 
-This project is part of my IT Support and Help Desk training portfolio under DigitalCyberLab.
+The project demonstrates the incident management workflow, including incident creation, investigation, troubleshooting documentation, customer communication, and resolution.
+
+This project is part of the DigitalCyberLab IT Support and Help Desk training portfolio.
 
 The goal is to develop practical skills and demonstrate familiarity with the ticket management workflow used by IT Support Specialists.
