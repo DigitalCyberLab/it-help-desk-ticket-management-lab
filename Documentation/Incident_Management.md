@@ -643,3 +643,35 @@ The simulated investigation identified a DHCP address assignment issue on the af
 **Screenshot:**
 
 ![Final Troubleshooting Assessment](../Screenshots/23_wifi_final_troubleshooting_assessment.png)
+
+### Wi-Fi Incident Resolution
+
+Incident INC0010005 was successfully moved to the Resolved state in ServiceNow.
+
+The simulated troubleshooting exercise identified a DHCP address assignment problem affecting the simulated Windows computer.
+
+The simulated issue was documented as corrected, with the computer receiving a valid network configuration.
+
+**Final Incident Details:**
+
+- Incident Number: INC0010005
+- Short Description: User unable to access the internet over Wi-Fi
+- Resolution Code: Solution provided
+- State: Resolved
+- Customer-facing resolution update: Submitted
+- Resolution Notes: Documented
+
+**Final Troubleshooting Outcome:**
+
+- Wi-Fi connection investigation: Completed.
+- Network connectivity testing: Completed.
+- DHCP troubleshooting: Completed.
+- IPv4 verification: Completed.
+- Wi-Fi interface verification: Completed.
+- Simulated DHCP issue: Resolved.
+
+**Training Note:** The affected Windows computer's DHCP issue and its correction were simulated. The actual DHCP renewal and network verification were performed on the technician's MacBook Air.
+
+**Screenshot:**
+
+![Wi-Fi Incident Resolved](../Screenshots/24_wifi_incident_resolved.png)
